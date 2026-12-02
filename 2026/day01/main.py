@@ -49,8 +49,8 @@ def main() -> None:
     raw_input = file_path.read_text()
 
     solution = Solution()
-    result_most_common, result_least_common = solution.solve(raw_input)
-    print({"Part1": result_most_common, "Part2": result_least_common})
+    part1_solution, part2_solution = solution.solve(raw_input)
+    print({"Part1": part1_solution, "Part2": part2_solution})
 
 
 if __name__ == "__main__":
